@@ -5,7 +5,7 @@ from dotenv import load_dotenv
 load_dotenv()
 client = Groq(api_key=os.environ["GROQ_API_KEY"])
 
-JUDGE_MODEL = "llama-3.1-8b-instant"  # small + cheap is fine for a narrow yes/no judgment
+JUDGE_MODEL = "openai/gpt-oss-20b"  # small + cheap is fine for a narrow yes/no judgment
 
 
 def llm_judge(answer: str, criteria: str) -> tuple[bool, str]:
