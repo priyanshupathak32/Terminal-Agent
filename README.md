@@ -27,7 +27,7 @@ an agent loop**, not just prompting a model and printing its answer.
 
 | Piece | Choice | Why |
 |---|---|---|
-| Inference | [Groq](https://groq.com) (`llama-3.3-70b-versatile`) | Free tier, fast, OpenAI-compatible tool-calling API |
+| Inference | [Groq](https://groq.com) (`openai/gpt-oss-120b`) | Free tier, fast, OpenAI-compatible tool-calling API |
 | CLI framework | [Click](https://click.palletsprojects.com) | Declarative commands, `--help` generation, real `pip install`-able entry point |
 | Web search | [Tavily](https://tavily.com) | Built specifically for LLM agents, simple API, free tier |
 | Packaging | `setup.py` (legacy, not PEP 517) | See "Known issues" below for why |
